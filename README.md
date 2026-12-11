@@ -1,6 +1,6 @@
 # AICT Lab 8 - Git and GitHub
 
-Student: MuneebIqbal22
+Student: MuneebIqbal22 - Bio A
 Section: BSSE
 FALL 2026
 
