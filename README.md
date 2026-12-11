@@ -8,3 +8,4 @@ FALL 2026
 This repository contains my practice work for the AICT lab on
 version control with Git and GitHub.
 My Git practice is going well.
+Pull Request practice completed.
