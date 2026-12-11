@@ -1,7 +1,8 @@
 # AICT Lab 8 - Git and GitHub
 
 Student: MuneebIqbal22
-Section: BSAI FALL 2026
+Section: BSSE
+FALL 2026
 
 ## About
 This repository contains my practice work for the AICT lab on
